@@ -1,9 +1,8 @@
 "use client";
 
 import { useState, useRef } from "react";
-import Link from "next/link";
-import { Send, CheckCircle, AlertCircle, Shield, MessageSquare } from "lucide-react";
-import { NON_MARKETING_SMS_CONSENT, MARKETING_SMS_CONSENT, SMS_REQUIRED_DISCLOSURE, SMS_SENDER_NAME } from "@/lib/sms-compliance";
+import { Send, CheckCircle, AlertCircle, Shield } from "lucide-react";
+import SmsConsentCheckbox from "@/components/ui/SmsConsentCheckbox";
 
 const RECAPTCHA_SITE_KEY = "6Le_12ksAAAAABNp1PpYbfXZP_tsb6qRIXA6WRU2";
 
@@ -59,7 +58,10 @@ export default function LeadForm({ compact = false, cityName }: LeadFormProps) {
     const form = formRef.current;
     if (!form) return;
 
-    const raw = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
+    const formData = new FormData(form);
+    const raw = Object.fromEntries(formData.entries()) as Record<string, string>;
+    // Unchecked boxes are omitted from FormData, so record an explicit boolean.
+    const smsConsent = formData.get("smsConsent") === "true";
 
     // Honeypot check
     if (raw.website) return;
@@ -77,7 +79,7 @@ export default function LeadForm({ compact = false, cityName }: LeadFormProps) {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(raw),
+        body: JSON.stringify({ ...raw, smsConsent }),
       });
 
       if (res.ok) {
@@ -152,53 +154,16 @@ export default function LeadForm({ compact = false, cityName }: LeadFormProps) {
         />
         {errors.city && <p className={errorClass}>{errors.city}</p>}
 
-        <div className="rounded-xl border border-gray-200 bg-gray-50 px-3 py-3 space-y-2.5">
-          <div className="flex items-center gap-2 pb-1 border-b border-gray-200">
-            <MessageSquare className="w-3.5 h-3.5 text-orange-500 flex-shrink-0" />
-            <span className="text-xs font-semibold text-gray-700">SMS Notifications from {SMS_SENDER_NAME} (Optional)</span>
-          </div>
-          <div className="flex items-start gap-3">
-            <input
-              id="nonMarketingSmsConsent-compact"
-              name="nonMarketingSmsConsent"
-              type="checkbox"
-              value="yes"
-              defaultChecked={false}
-              className="mt-0.5 h-4 w-4 flex-shrink-0 accent-orange-500"
-            />
-            <label htmlFor="nonMarketingSmsConsent-compact" className="cursor-pointer text-xs leading-snug text-gray-700">
-              {NON_MARKETING_SMS_CONSENT}
-            </label>
-          </div>
-          <div className="flex items-start gap-3">
-            <input
-              id="marketingSmsConsent-compact"
-              name="marketingSmsConsent"
-              type="checkbox"
-              value="yes"
-              defaultChecked={false}
-              className="mt-0.5 h-4 w-4 flex-shrink-0 accent-orange-500"
-            />
-            <label htmlFor="marketingSmsConsent-compact" className="cursor-pointer text-xs leading-snug text-gray-700">
-              {MARKETING_SMS_CONSENT}
-            </label>
-          </div>
-          <p className="text-[11px] text-gray-500 leading-snug pt-0.5">
-            {SMS_REQUIRED_DISCLOSURE}
-          </p>
-          <p className="text-[11px] text-gray-500">
-            <Link href="/terms" className="font-medium text-orange-700 underline underline-offset-2 hover:text-orange-800">Terms &amp; Conditions</Link>
-            {" · "}
-            <Link href="/privacy-policy" className="font-medium text-orange-700 underline underline-offset-2 hover:text-orange-800">Privacy Policy</Link>
-          </p>
-        </div>
-
         {status === "error" && (
           <div className="flex items-center gap-2 text-red-600 text-sm bg-red-50 border border-red-200 rounded-xl p-3">
             <AlertCircle className="w-4 h-4 flex-shrink-0" />
             {submitError || "Something went wrong. Please call us directly or try again."}
           </div>
         )}
+
+        <div className="rounded-xl border border-gray-300 bg-white px-3 py-3">
+          <SmsConsentCheckbox id="smsConsent-compact" />
+        </div>
 
         <button
           type="submit"
@@ -263,48 +228,6 @@ export default function LeadForm({ compact = false, cityName }: LeadFormProps) {
         </div>
       </div>
 
-      {/* SMS consent — A2P 10DLC compliant: sender identified, unchecked by default, required disclosure, policy links */}
-      <div className="rounded-xl border border-gray-200 bg-gray-50 px-4 py-4 space-y-3">
-        <div className="flex items-center gap-2 pb-2 border-b border-gray-200">
-          <MessageSquare className="w-4 h-4 text-orange-500 flex-shrink-0" />
-          <span className="text-sm font-semibold text-gray-800">SMS Notifications from {SMS_SENDER_NAME} <span className="text-gray-500 font-normal">(Optional)</span></span>
-        </div>
-        <div className="flex items-start gap-3">
-          <input
-            id="nonMarketingSmsConsent"
-            name="nonMarketingSmsConsent"
-            type="checkbox"
-            value="yes"
-            defaultChecked={false}
-            className="mt-1 h-4 w-4 flex-shrink-0 accent-orange-500"
-          />
-          <label htmlFor="nonMarketingSmsConsent" className="cursor-pointer text-xs leading-relaxed text-gray-700 sm:text-sm">
-            {NON_MARKETING_SMS_CONSENT}
-          </label>
-        </div>
-        <div className="flex items-start gap-3">
-          <input
-            id="marketingSmsConsent"
-            name="marketingSmsConsent"
-            type="checkbox"
-            value="yes"
-            defaultChecked={false}
-            className="mt-1 h-4 w-4 flex-shrink-0 accent-orange-500"
-          />
-          <label htmlFor="marketingSmsConsent" className="cursor-pointer text-xs leading-relaxed text-gray-700 sm:text-sm">
-            {MARKETING_SMS_CONSENT}
-          </label>
-        </div>
-        <p className="text-xs text-gray-500 leading-relaxed">
-          {SMS_REQUIRED_DISCLOSURE}
-        </p>
-        <p className="text-xs text-gray-500">
-          <Link href="/terms" className="font-medium text-orange-700 underline underline-offset-2 hover:text-orange-800">Terms &amp; Conditions</Link>
-          {" · "}
-          <Link href="/privacy-policy" className="font-medium text-orange-700 underline underline-offset-2 hover:text-orange-800">Privacy Policy</Link>
-        </p>
-      </div>
-
       {/* Message */}
       <div>
         <label htmlFor="message" className={labelClass}>Additional Details</label>
@@ -323,6 +246,10 @@ export default function LeadForm({ compact = false, cityName }: LeadFormProps) {
           {submitError || "Something went wrong. Please call us directly or try again."}
         </div>
       )}
+
+      <div className="rounded-xl border border-gray-300 bg-white px-4 py-4">
+        <SmsConsentCheckbox id="smsConsent" />
+      </div>
 
       <button
         type="submit"

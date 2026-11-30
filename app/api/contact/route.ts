@@ -8,6 +8,8 @@ const schema = z.object({
   city: z.string().min(2),
   budget: z.string().optional(),
   roofSize: z.string().optional(),
+  // Optional conversational SMS opt-in. Absent or false must not block submit.
+  smsConsent: z.boolean().optional(),
   nonMarketingSmsConsent: z.string().optional(),
   marketingSmsConsent: z.string().optional(),
   message: z.string().optional(),
@@ -29,8 +31,7 @@ Email: ${data.email}
 City: ${data.city}
 Estimated Budget: ${data.budget || "Not provided"}
 Approx. Roof Size: ${data.roofSize || "Not provided"}
-Non-Marketing SMS Consent: ${data.nonMarketingSmsConsent === "yes" ? "Yes" : "No"}
-Marketing SMS Consent: ${data.marketingSmsConsent === "yes" ? "Yes" : "No"}
+Conversational SMS Consent: ${data.smsConsent === true ? "true" : "false"}
 Message: ${data.message || "None provided"}
 
 ---

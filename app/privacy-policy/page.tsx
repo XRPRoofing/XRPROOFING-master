@@ -73,9 +73,9 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-2xl font-black text-gray-900 mb-3">3. SMS / Text Messaging Privacy</h2>
               <p className="mb-3">
-                When you opt in to receive SMS messages from {SITE_NAME} &mdash; by submitting a form on our website and
-                providing explicit consent through a required checkbox &mdash; we collect your mobile number and consent record
-                (timestamp and opt-in source). We do not send messages without explicit consent collected through this form.
+                When you opt in to receive conversational SMS messages from {SITE_NAME} &mdash; by submitting a form on our website and
+                checking the optional SMS consent checkbox, which is not pre-checked and is not required to submit the form &mdash; we collect your mobile number and consent record
+                (timestamp and opt-in source). We do not send messages without that explicit consent.
               </p>
               <p className="mb-3 font-semibold text-gray-900">
                 We do not sell, rent, share, or disclose your mobile phone number, SMS opt-in data, or SMS consent records to any third party
@@ -156,6 +156,7 @@ export default function PrivacyPolicyPage() {
               <p className="mb-2">If you have questions or requests about this Privacy Policy, contact us at:</p>
               <ul className="list-none space-y-1">
                 <li><strong>{SITE_NAME}</strong></li>
+                <li>Arizona ROC #350898</li>
                 <li>{ADDRESS}</li>
                 <li>Phone: <a href={PHONE_HREF} className="text-orange-700 hover:underline">{PHONE}</a></li>
                 <li>Email: <a href={`mailto:${EMAIL}`} className="text-orange-700 hover:underline">{EMAIL}</a></li>
