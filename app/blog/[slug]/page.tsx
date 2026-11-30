@@ -1700,7 +1700,7 @@ const allPosts: Record<string, BlogPost> = {
       },
       {
         heading: "What Emergency Roof Repair Usually Includes",
-        body: "Emergency service usually starts with tarp installation, emergency sealant, temporary membrane patches, loose material removal, or securing wind-lifted areas. Permanent repair is scheduled after the roof is stable and materials are confirmed. XRP Roofing documents the emergency condition with photos and written notes so homeowners have a dated record of the roof's condition.",
+        body: "Emergency service usually starts with tarp installation, emergency sealant, temporary membrane patches, loose material removal, or securing wind-lifted areas. Permanent repair is scheduled after the roof is stable and materials are confirmed. XRP Roofing documents the emergency condition with photos and written notes so homeowners have a dated record of the roof's condition. If the property is in Phoenix, the [emergency roof repair page for Phoenix, AZ](/emergency-roof-repair-phoenix) covers how monsoon wind, heat, and tile, shingle, flat, and foam roofs change that first response.",
       },
       {
         heading: "Insurance Documentation Matters",
@@ -1713,6 +1713,7 @@ const allPosts: Record<string, BlogPost> = {
       { q: "Is a tarp a permanent roof repair?", a: "No. A tarp is temporary weatherproofing designed to limit further damage until permanent repairs can be completed safely and correctly." },
     ],
     relatedServices: [
+      { label: "Emergency Roof Repair in Phoenix", href: "/emergency-roof-repair-phoenix" },
       { label: "Emergency Roof Repair", href: "/services/emergency-roof-repair" },
       { label: "Roof Repair", href: "/services/roof-repair" },
       { label: "Storm Damage Roofing", href: "/services/storm-damage-roofing" },

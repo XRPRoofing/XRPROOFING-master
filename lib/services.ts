@@ -169,3 +169,11 @@ export function getRelatedServices(slug: string): Service[] {
     .map((s) => getService(s))
     .filter(Boolean) as Service[];
 }
+
+/** Phoenix emergency repair has its own page, so city+service links should not hit the thin URL. */
+export function cityServicePath(citySlug: string, serviceSlug: string): string {
+  if (citySlug === "phoenix-az" && serviceSlug === "emergency-roof-repair") {
+    return "/emergency-roof-repair-phoenix";
+  }
+  return `/locations/${citySlug}/${serviceSlug}`;
+}

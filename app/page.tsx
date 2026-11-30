@@ -145,6 +145,13 @@ export default function HomePage() {
                 <p>
                   We specify materials rated for high-temperature desert environments, use installation techniques proven in Arizona conditions, and back every project with written workmanship warranties. Our licensed and insured team has completed hundreds of projects across the Phoenix metro — and we treat every one like our reputation depends on it.
                 </p>
+                <p>
+                  If water is coming in right now, or monsoon wind left the roof deck open, start with{" "}
+                  <Link href="/emergency-roof-repair-phoenix" className="font-semibold text-orange-700 hover:text-orange-800">
+                    emergency roof repair in Phoenix
+                  </Link>
+                  . Active leaks are handled before routine scheduling.
+                </p>
               </div>
               <ul className="mt-6 space-y-3">
                 {[
