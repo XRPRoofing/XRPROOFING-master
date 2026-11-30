@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PHONE, PHONE_HREF, EMAIL, ADDRESS, SITE_NAME, SITE_URL } from "@/lib/constants";
-import { MARKETING_SMS_CONSENT, NON_MARKETING_SMS_CONSENT, SMS_REQUIRED_DISCLOSURE } from "@/lib/sms-compliance";
+import { CONVERSATIONAL_SMS_CONSENT, SMS_REQUIRED_DISCLOSURE } from "@/lib/sms-compliance";
 
 export const metadata: Metadata = {
   title: `Terms & Conditions | ${SITE_NAME}`,
@@ -59,26 +59,21 @@ export default function TermsPage() {
 
               <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Program Description</h3>
               <p>
-                {SITE_NAME} sends transactional SMS messages to customers who request roofing services through our website.
-                Messages include appointment confirmations, appointment reminders, technician-on-the-way updates, job status updates,
-                and missed-call follow-ups. If you separately opt in to marketing messages, we may also send promotions, discounts,
-                seasonal offers, and special deals.
+                {SITE_NAME} sends conversational SMS messages to people who request roofing services through our website
+                and check the optional consent box. Messages may include replies to your inquiry, appointment scheduling,
+                and job-related updates about the work you asked us about.
               </p>
 
               <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">How to Opt In</h3>
               <p>
-                You can opt in by submitting your phone number through a contact form on <a href={SITE_URL} className="text-orange-700 hover:underline">{SITE_URL}</a>
-                {" "}and checking one or both optional consent checkboxes that state:
+                You can opt in by submitting your phone number through a contact or estimate form on <a href={SITE_URL} className="text-orange-700 hover:underline">{SITE_URL}</a>
+                {" "}and checking the optional consent checkbox. The checkbox is not pre-checked and is not required to submit the form. It states:
               </p>
               <p className="italic border-l-4 border-orange-400 pl-4 my-3 text-gray-800">
-                &ldquo;{NON_MARKETING_SMS_CONSENT}&rdquo;
-              </p>
-              <p className="italic border-l-4 border-orange-400 pl-4 my-3 text-gray-800">
-                &ldquo;{MARKETING_SMS_CONSENT}&rdquo;
+                &ldquo;{CONVERSATIONAL_SMS_CONSENT}&rdquo;
               </p>
               <p>
-                The checkboxes are not pre-checked and are optional. We do not send messages without explicit consent
-                collected through this form.
+                We do not send messages without explicit consent collected through this form.
               </p>
 
               <div className="mt-3 rounded-lg bg-white border border-orange-300 px-4 py-3">
@@ -185,6 +180,7 @@ export default function TermsPage() {
               <h2 className="text-2xl font-black text-gray-900 mb-3">Contact</h2>
               <ul className="list-none space-y-1">
                 <li><strong>{SITE_NAME}</strong></li>
+                <li>Arizona ROC #350898</li>
                 <li>{ADDRESS}</li>
                 <li>Phone: <a href={PHONE_HREF} className="text-orange-700 hover:underline">{PHONE}</a></li>
                 <li>Email: <a href={`mailto:${EMAIL}`} className="text-orange-700 hover:underline">{EMAIL}</a></li>
