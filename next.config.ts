@@ -304,6 +304,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/emergency-roof-repair-phoenix/",
+        destination: "/emergency-roof-repair-phoenix",
+        permanent: true,
+      },
+      {
+        source: "/locations/phoenix-az/emergency-roof-repair",
+        destination: "/emergency-roof-repair-phoenix",
+        permanent: true,
+      },
+      {
+        source: "/locations/phoenix-az/emergency-roof-repair/",
+        destination: "/emergency-roof-repair-phoenix",
+        permanent: true,
+      },
+      {
         source: "/about/",
         destination: "/about",
         permanent: true,

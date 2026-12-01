@@ -6,7 +6,7 @@ import { CheckCircle, ArrowRight, MapPin } from "lucide-react";
 import { SITE_URL } from "@/lib/constants";
 import { cityPageDescription, cityPageTitle } from "@/lib/seo";
 import { cities, getCity, getNearbyCities } from "@/lib/cities";
-import { services, getService } from "@/lib/services";
+import { services, getService, cityServicePath } from "@/lib/services";
 import { cityPageContent } from "@/lib/contentEngine";
 import { getCityImage } from "@/lib/images";
 import CTASection from "@/components/ui/CTASection";
@@ -160,6 +160,15 @@ export default async function CityPage({
                     </li>
                   ))}
                 </ul>
+                {city.slug === "phoenix-az" && (
+                  <p className="text-gray-700 leading-relaxed mt-4">
+                    For an active leak, an exposed roof deck, or a roof opened by monsoon wind, start with{" "}
+                    <Link href="/emergency-roof-repair-phoenix" className="font-semibold text-orange-700 hover:text-orange-800">
+                      emergency roof repair in Phoenix
+                    </Link>
+                    . That page covers what to do first on tile, shingle, flat, and foam roofs before the next storm cell.
+                  </p>
+                )}
               </div>
 
               <div>
@@ -214,7 +223,7 @@ export default async function CityPage({
             {featuredServiceObjects.map((service) => (
               <Link
                 key={service.slug}
-                href={`/locations/${citySlug}/${service.slug}`}
+                href={cityServicePath(citySlug, service.slug)}
                 className="group bg-white hover:bg-orange-50 border border-gray-200 hover:border-orange-300 rounded-2xl p-5 transition-all duration-200"
               >
                 <div className="mb-2"><ServiceIcon slug={service.slug} /></div>
@@ -250,7 +259,7 @@ export default async function CityPage({
               {services.slice(4).map((service) => (
                 <Link
                   key={service.slug}
-                  href={`/locations/${citySlug}/${service.slug}`}
+                  href={cityServicePath(citySlug, service.slug)}
                   className="text-sm text-gray-600 hover:text-orange-500 bg-white border border-gray-200 hover:border-orange-200 px-3 py-1.5 rounded-full transition-colors"
                 >
                   {service.name} in {city.name}

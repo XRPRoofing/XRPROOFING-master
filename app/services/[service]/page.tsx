@@ -465,6 +465,21 @@ export default async function ServicePage({
                 ))}
               </div>
 
+              {serviceSlug === "emergency-roof-repair" && (
+                <div className="mt-6 rounded-2xl border border-orange-200 bg-orange-50 p-5">
+                  <h3 className="font-black text-gray-900 mb-2">Emergency roof repair in Phoenix, AZ</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                    The property is inside Phoenix, and water is coming in or the roof deck is open. The Phoenix page covers what to do first on tile, shingle, flat, and foam roofs during monsoon wind and desert heat.
+                  </p>
+                  <Link
+                    href="/emergency-roof-repair-phoenix"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-orange-700 hover:text-orange-800"
+                  >
+                    Emergency Roof Repair in Phoenix <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              )}
+
               {/* Why Choose */}
               <div className="mt-8 bg-orange-50 rounded-2xl p-6">
                 <h3 className="font-black text-gray-900 text-lg mb-4">
@@ -509,7 +524,7 @@ export default async function ServicePage({
               )}
 
               {/* City Links */}
-              <div className="mt-10">
+              {topCityLinks.length > 0 && <div className="mt-10">
                 <h2 className="text-xl font-black text-gray-900 mb-4">
                   Local {service.name} Service Areas Near Phoenix
                 </h2>
@@ -525,7 +540,7 @@ export default async function ServicePage({
                     </Link>
                   ))}
                 </div>
-              </div>
+              </div>}
             </div>
 
             {/* Sidebar */}
@@ -550,6 +565,17 @@ export default async function ServicePage({
                         </Link>
                       </li>
                     ))}
+                    {(serviceSlug === "emergency-roof-repair" || serviceSlug === "storm-damage-roofing") && (
+                      <li>
+                        <Link
+                          href="/emergency-roof-repair-phoenix"
+                          className="flex items-center gap-2 text-sm text-gray-600 hover:text-orange-500 transition-colors"
+                        >
+                          <ServiceIcon slug="emergency-roof-repair" size="sm" />
+                          Emergency Roof Repair in Phoenix
+                        </Link>
+                      </li>
+                    )}
                     {FOAM_RELATED_SLUGS.includes(serviceSlug) && (
                       <li>
                         <Link

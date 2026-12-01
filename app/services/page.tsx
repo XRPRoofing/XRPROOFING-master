@@ -99,6 +99,7 @@ export default function ServicesPage() {
               { label: "SPF Roofing", href: "/phoenix-foam-roofing" },
               { label: "Elastomeric Coatings", href: "/phoenix-foam-roofing" },
               { label: "Emergency Roof Repair", href: "/services/emergency-roof-repair" },
+              { label: "Emergency Roof Repair in Phoenix", href: "/emergency-roof-repair-phoenix" },
               { label: "Roof Leak Repair", href: "/services/roof-repair" },
               { label: "Storm Damage Inspection", href: "/services/storm-damage-roofing" },
               { label: "Commercial Roofing Pricing", href: "/services/commercial-roofing" },
