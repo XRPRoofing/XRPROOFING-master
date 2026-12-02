@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PHONE, PHONE_HREF, EMAIL, ADDRESS, SITE_NAME, SITE_URL } from "@/lib/constants";
-import { CONVERSATIONAL_SMS_CONSENT, SMS_REQUIRED_DISCLOSURE } from "@/lib/sms-compliance";
+import { CONVERSATIONAL_SMS_CONSENT, PRIVACY_POLICY_URL, TERMS_OF_SERVICE_URL } from "@/lib/sms-compliance";
 
 export const metadata: Metadata = {
   title: `Terms & Conditions | ${SITE_NAME}`,
@@ -48,73 +47,73 @@ export default function TermsPage() {
               </p>
             </div>
 
-            {/* SMS TERMS - most important for A2P review */}
-            <div className="bg-orange-50 border border-orange-200 rounded-xl p-6">
+            <div id="sms-terms" className="scroll-mt-32 bg-orange-50 border border-orange-200 rounded-xl p-6">
               <h2 className="text-2xl font-black text-gray-900 mb-3">
-                SMS / Text Messaging Program Terms
+                SMS Terms &amp; Conditions
               </h2>
-
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Program Name</h3>
-              <p>XRP Roofing Customer Service Notifications.</p>
-
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Program Description</h3>
-              <p>
-                {SITE_NAME} sends conversational SMS messages to people who request roofing services through our website
-                and check the optional consent box. Messages may include replies to your inquiry, appointment scheduling,
-                and job-related updates about the work you asked us about.
+              <p className="mb-4">
+                {SITE_NAME} is a Phoenix-metro roofing contractor, Arizona ROC #350898. This section covers the conversational
+                text messages we may send after you ask us about a roof and choose to hear back by text.
               </p>
 
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">How to Opt In</h3>
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">What these messages are</h3>
               <p>
-                You can opt in by submitting your phone number through a contact or estimate form on <a href={SITE_URL} className="text-orange-700 hover:underline">{SITE_URL}</a>
-                {" "}and checking the optional consent checkbox. The checkbox is not pre-checked and is not required to submit the form. It states:
+                Conversational SMS from {SITE_NAME} is a back-and-forth about a request you started. A text may be our reply
+                to an estimate or inspection request, help scheduling an appointment or a reminder of a time we already set,
+                a project update, a status update on inspection notes you asked us to prepare for an insurance claim, or a
+                follow-up question we need answered to keep that request moving. These messages stay tied to that conversation.
+                The box on our forms is not a sign-up for advertisements.
+              </p>
+
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">How you opt in</h3>
+              <p>
+                You opt in by checking the SMS consent box on a form on our website, including the contact form and free-estimate
+                forms. The box is optional. It is unchecked when the page loads, and you can send the form without checking it.
+                Consent to receive texts is not a condition of purchase or service. We do not text you unless that box was checked.
+                The box reads:
               </p>
               <p className="italic border-l-4 border-orange-400 pl-4 my-3 text-gray-800">
                 &ldquo;{CONVERSATIONAL_SMS_CONSENT}&rdquo;
               </p>
+
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Rates and how often we text</h3>
               <p>
-                We do not send messages without explicit consent collected through this form.
+                Message and data rates may apply. Your carrier sets those rates; {SITE_NAME} does not add a fee for the texts.
+                Message frequency may vary. One scheduling question can be a short exchange, while an inspection that is booked,
+                moved, and then updated can take more messages across the life of that request.
               </p>
 
-              <div className="mt-3 rounded-lg bg-white border border-orange-300 px-4 py-3">
-                <p className="text-sm font-semibold text-gray-800">{SMS_REQUIRED_DISCLOSURE}</p>
-              </div>
-
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Message Frequency</h3>
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Opting out and getting help</h3>
               <p>
-                Message frequency varies based on your service request. You will typically receive between 2 and 10 messages per service job.
+                Reply STOP to opt out. After you reply STOP, you will get one confirmation message, and then we will stop
+                texting that number unless you opt in again on our website. Reply HELP for assistance. You can also reach
+                us by phone at{" "}
+                <a href={PHONE_HREF} className="font-medium text-orange-700 underline underline-offset-2">{PHONE}</a>
+                {" "}or by email at{" "}
+                <a href={`mailto:${EMAIL}`} className="font-medium text-orange-700 underline underline-offset-2 break-all">{EMAIL}</a>.
               </p>
 
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Message &amp; Data Rates</h3>
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Delivery</h3>
               <p>
-                <strong>Message and data rates may apply.</strong> Check with your mobile carrier for details on your plan.
-                {SITE_NAME} does not charge you for receiving messages.
+                Carriers are not liable for delayed or undelivered messages.
               </p>
 
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">How to Get Help</h3>
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Your mobile number</h3>
               <p>
-                Reply <strong>HELP</strong> to any message for help, or contact us at <a href={PHONE_HREF} className="text-orange-700 hover:underline">{PHONE}</a>
-                {" "}or <a href={`mailto:${EMAIL}`} className="text-orange-700 hover:underline">{EMAIL}</a>.
+                Mobile numbers and SMS opt-in consent are not shared with or sold to third parties or affiliates for marketing purposes.
               </p>
 
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">How to Opt Out</h3>
+              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Related pages</h3>
               <p>
-                You can cancel the SMS service at any time by replying <strong>STOP</strong> to any message. After replying STOP,
-                you will receive a confirmation message and will not receive further messages. To rejoin, sign up again on our website
-                or reply <strong>START</strong>.
-              </p>
-
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Supported Carriers</h3>
-              <p>
-                Supported carriers include AT&amp;T, T-Mobile, Verizon Wireless, Sprint, Boost Mobile, MetroPCS, U.S. Cellular, Cricket,
-                Virgin Mobile, and most other U.S. carriers. Carriers are not liable for delayed or undelivered messages.
-              </p>
-
-              <h3 className="text-lg font-bold text-gray-900 mt-4 mb-2">Privacy</h3>
-              <p>
-                Information you share in connection with this SMS program is handled in accordance with our{" "}
-                <Link href="/privacy-policy" className="text-orange-700 hover:underline">Privacy Policy</Link>.
-                We do not share or sell your mobile phone number or SMS opt-in data with third parties or affiliates for marketing purposes.
+                Read how we handle personal information in our{" "}
+                <a href={PRIVACY_POLICY_URL} className="font-medium text-orange-700 underline underline-offset-2 break-all">
+                  Privacy Policy ({PRIVACY_POLICY_URL})
+                </a>
+                . These SMS terms are part of our{" "}
+                <a href={TERMS_OF_SERVICE_URL} className="font-medium text-orange-700 underline underline-offset-2 break-all">
+                  Terms &amp; Conditions ({TERMS_OF_SERVICE_URL})
+                </a>
+                .
               </p>
             </div>
 

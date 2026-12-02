@@ -84,7 +84,11 @@ export default function PrivacyPolicyPage() {
               <p>
                 Message frequency varies based on your service request. Message and data rates may apply.
                 You may opt out at any time by replying <strong>STOP</strong>, or get help by replying <strong>HELP</strong>.
-                See our <Link href="/terms" className="text-orange-700 hover:underline">Terms &amp; Conditions</Link> for the full SMS program terms.
+                The program rules are in our{" "}
+                <Link href="/terms#sms-terms" className="font-medium text-orange-700 underline underline-offset-2 hover:text-orange-800">
+                  SMS Terms &amp; Conditions
+                </Link>
+                .
               </p>
             </div>
 
