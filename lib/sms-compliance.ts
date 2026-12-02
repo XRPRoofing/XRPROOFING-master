@@ -15,9 +15,5 @@ export const TERMS_OF_SERVICE_URL = `${SITE_URL}/terms`;
 export const CONVERSATIONAL_SMS_CONSENT =
   `By checking this box, I consent to receive Conversational SMS from XRP Roofing. Reply STOP to opt-out; Reply HELP for support; Message & data rates may apply; Messaging frequency may vary. Visit ${PRIVACY_POLICY_URL} to see our privacy policy and ${TERMS_OF_SERVICE_URL} for our Terms of Service.`;
 
-/**
- * Program terms disclosure used on the Terms page. The form label already includes
- * STOP, HELP, rates, and frequency; this line repeats them in the SMS program terms.
- */
-export const SMS_REQUIRED_DISCLOSURE =
-  "Message frequency varies. Msg & data rates may apply. Reply STOP to opt out. Reply HELP for assistance.";
+/** Terms-page anchor for the SMS Terms & Conditions section. The visible consent sentence stays TERMS_OF_SERVICE_URL. */
+export const SMS_TERMS_URL = `${TERMS_OF_SERVICE_URL}#sms-terms`;

@@ -1,4 +1,4 @@
-import { PRIVACY_POLICY_URL, TERMS_OF_SERVICE_URL } from "@/lib/sms-compliance";
+import { PRIVACY_POLICY_URL, SMS_TERMS_URL, TERMS_OF_SERVICE_URL } from "@/lib/sms-compliance";
 
 /**
  * Optional conversational SMS opt-in. Unchecked by default (no defaultChecked / checked)
@@ -25,7 +25,7 @@ export default function SmsConsentCheckbox({ id }: { id: string }) {
         </a>{" "}
         to see our privacy policy and{" "}
         <a
-          href={TERMS_OF_SERVICE_URL}
+          href={SMS_TERMS_URL}
           className="font-medium text-orange-700 underline underline-offset-2 break-all"
         >
           {TERMS_OF_SERVICE_URL}
