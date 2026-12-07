@@ -174,6 +174,18 @@ export default async function CityPage({
                 </h2>
                 <p className="text-gray-700 leading-relaxed">{content.whyUs}</p>
               </div>
+              {citySlug === "scottsdale-az" && (
+                <div className="border border-orange-200 rounded-2xl p-6">
+                  <h2 className="text-xl font-black text-gray-900 mb-3">Tile roof repair in Scottsdale</h2>
+                  <p className="text-gray-700 leading-relaxed">
+                    Cracked concrete or clay tile, loose ridge mortar, and leaks under tile that still looks fine from the street are a different job from a general roofing visit. The{" "}
+                    <Link href="/tile-roof-repair-scottsdale" className="font-semibold text-orange-700 hover:text-orange-800">
+                      Scottsdale tile roof repair
+                    </Link>{" "}
+                    page covers McCormick Ranch, Gainey Ranch, DC Ranch, the Troon area, and the mixed roofs in Old Town and South Scottsdale.
+                  </p>
+                </div>
+              )}
             </div>
 
             {/* Sidebar */}

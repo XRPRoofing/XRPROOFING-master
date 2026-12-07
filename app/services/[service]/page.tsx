@@ -480,6 +480,21 @@ export default async function ServicePage({
                 </ul>
               </div>
 
+              {serviceSlug === "tile-roofing" && (
+                <div className="mt-6 rounded-2xl border border-orange-200 bg-white p-5">
+                  <h3 className="font-black text-gray-900 mb-2">Tile roof repair in Scottsdale</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                    Scottsdale associations in McCormick Ranch, Gainey Ranch, DC Ranch, and the Troon area usually specify the tile profile. A cracked tile or a stain under an intact field is often a repair or a lift-and-relay, not a new roof.
+                  </p>
+                  <Link
+                    href="/tile-roof-repair-scottsdale"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-orange-700 hover:text-orange-800"
+                  >
+                    Tile roof repair in Scottsdale <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              )}
+
               {authority && (
                 <div className="mt-8 space-y-6">
                   <div>
