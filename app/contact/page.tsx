@@ -57,10 +57,15 @@ export default function ContactPage() {
                 </p>
                 <LeadForm />
                 <p className="text-sm text-gray-600 mt-6 text-center">
-                  Prefer to pick a time yourself?{" "}
+                  Call{" "}
+                  <a href={PHONE_HREF} className="text-orange-700 font-semibold hover:text-orange-800">
+                    {PHONE}
+                  </a>
+                  {" "}or{" "}
                   <Link href="/book" className="text-orange-700 font-semibold hover:text-orange-800">
-                    Book your inspection online →
+                    request an inspection
                   </Link>
+                  .
                 </p>
               </div>
             </div>
