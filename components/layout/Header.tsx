@@ -110,7 +110,7 @@ export default function Header() {
               Contact
             </Link>
             <Link href="/book" className="px-3 py-2 text-gray-700 hover:text-[#1a3a8f] font-medium text-sm rounded-md hover:bg-[#eef2fb] transition-colors">
-              Book Online
+              Get a Free Estimate
             </Link>
           </nav>
 
@@ -175,7 +175,7 @@ export default function Header() {
               { href: "/about", label: "About" },
               { href: "/blog", label: "Blog" },
               { href: "/contact", label: "Contact" },
-              { href: "/book", label: "Book Online" },
+              { href: "/book", label: "Get a Free Estimate" },
             ].map((item) => (
               <Link
                 key={item.href}
