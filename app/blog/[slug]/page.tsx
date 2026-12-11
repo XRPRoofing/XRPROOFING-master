@@ -21,7 +21,7 @@ const allPosts: Record<string, BlogPost> = {
     sections: [
       {
         heading: "Tile Is Only One Part of the System",
-        body: "This guide explains how a Phoenix [tile roof](/services/tile-roofing) actually works, why underlayment and flashing fail first, and what that means for your home in [Phoenix](/locations/phoenix-az), [Scottsdale](/locations/scottsdale-az), [Mesa](/locations/mesa-az), [Chandler](/locations/chandler-az), and across the Valley.",
+        body: "This guide explains how a Phoenix [tile roof](/services/tile-roofing) actually works, why underlayment and flashing fail first, and what that means for your home in [Phoenix](/locations/phoenix-az), [Scottsdale](/locations/scottsdale-az), [Mesa](/locations/mesa-az), [Chandler](/locations/chandler-az), and across the Valley. For cracked tile and leaks on Scottsdale concrete and clay roofs, see [tile roof repair in Scottsdale](/tile-roof-repair-scottsdale).",
       },
       {
         heading: "How a Phoenix Tile Roof System Really Works",
@@ -131,6 +131,7 @@ const allPosts: Record<string, BlogPost> = {
       },
     ],
     relatedServices: [
+      { label: "Tile Roof Repair in Scottsdale", href: "/tile-roof-repair-scottsdale" },
       { label: "Tile Roofing", href: "/services/tile-roofing" },
       { label: "Roof Repair", href: "/services/roof-repair" },
       { label: "Roof Replacement", href: "/services/roof-replacement" },
@@ -727,7 +728,7 @@ const allPosts: Record<string, BlogPost> = {
       },
       {
         heading: "Phoenix-Metro Homes Have Different Roofing Challenges",
-        body: "The goal is not simply to tell you that your roof is \"old.\" The goal is to determine what is actually failing and what level of work makes sense. Tile roofing is common throughout [Phoenix](/locations/phoenix-az), [Scottsdale](/locations/scottsdale-az), [Mesa](/locations/mesa-az), [Chandler](/locations/chandler-az), [Gilbert](/locations/gilbert-az), [Tempe](/locations/tempe-az), [Glendale](/locations/glendale-az), [Peoria](/locations/peoria-az), and the surrounding Valley. But the conditions from one property to another can vary significantly. A roof with heavy sun exposure may age differently than a roof with more shade. A home with several valleys may experience different drainage stresses than a simple gable roof. Homes with solar systems, additions, skylights, patio roofs, HVAC penetrations, or previous remodeling may have additional waterproofing details that should be inspected carefully. This is why an estimate based only on square footage cannot tell the whole story.",
+        body: "The goal is not simply to tell you that your roof is \"old.\" The goal is to determine what is actually failing and what level of work makes sense. Tile roofing is common throughout [Phoenix](/locations/phoenix-az), [Scottsdale](/locations/scottsdale-az), [Mesa](/locations/mesa-az), [Chandler](/locations/chandler-az), [Gilbert](/locations/gilbert-az), [Tempe](/locations/tempe-az), [Glendale](/locations/glendale-az), [Peoria](/locations/peoria-az), and the surrounding Valley. Scottsdale homeowners comparing a cracked tile with a leak under tile that still looks intact can start with [tile roof repair in Scottsdale](/tile-roof-repair-scottsdale). But the conditions from one property to another can vary significantly. A roof with heavy sun exposure may age differently than a roof with more shade. A home with several valleys may experience different drainage stresses than a simple gable roof. Homes with solar systems, additions, skylights, patio roofs, HVAC penetrations, or previous remodeling may have additional waterproofing details that should be inspected carefully. This is why an estimate based only on square footage cannot tell the whole story.",
       },
       {
         heading: "Don't Wait for a Ceiling Stain to Inspect the Roof",
@@ -785,6 +786,7 @@ const allPosts: Record<string, BlogPost> = {
       },
     ],
     relatedServices: [
+      { label: "Tile Roof Repair in Scottsdale", href: "/tile-roof-repair-scottsdale" },
       { label: "Tile Roofing", href: "/services/tile-roofing" },
       { label: "Roof Repair", href: "/services/roof-repair" },
       { label: "Roof Replacement", href: "/services/roof-replacement" },

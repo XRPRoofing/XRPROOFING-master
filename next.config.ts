@@ -313,6 +313,11 @@ const nextConfig: NextConfig = {
         destination: "/contact",
         permanent: true,
       },
+      {
+        source: "/tile-roof-repair-scottsdale/",
+        destination: "/tile-roof-repair-scottsdale",
+        permanent: true,
+      },
 
       // Short URL for compliance / bookmarks → canonical privacy page
       {
