@@ -6,7 +6,7 @@ import { CheckCircle, ArrowRight, MapPin } from "lucide-react";
 import { SITE_URL } from "@/lib/constants";
 import { cityServiceDescription, cityServiceTitle } from "@/lib/seo";
 import { cities, getCity, getNearbyCities } from "@/lib/cities";
-import { services, getService, getRelatedServices } from "@/lib/services";
+import { services, getService, getRelatedServices, cityServicePath } from "@/lib/services";
 import { cityServiceContent } from "@/lib/contentEngine";
 import { getServiceImage } from "@/lib/images";
 import CTASection from "@/components/ui/CTASection";
@@ -257,7 +257,7 @@ export default async function CityServicePage({
                     {nearbyCities.map((nearbyCity) => (
                       <Link
                         key={nearbyCity.slug}
-                        href={`/locations/${nearbyCity.slug}/${serviceSlug}`}
+                        href={cityServicePath(nearbyCity.slug, serviceSlug)}
                         className="group flex items-center gap-1.5 text-sm text-gray-600 hover:text-orange-500 bg-gray-50 hover:bg-orange-50 border border-gray-200 hover:border-orange-200 rounded-xl px-3 py-2 transition-colors"
                       >
                         <MapPin className="w-3 h-3 text-orange-400 flex-shrink-0" />
@@ -294,7 +294,7 @@ export default async function CityServicePage({
                     {relatedServices.map((s) => (
                       <li key={s.slug}>
                         <Link
-                          href={`/locations/${citySlug}/${s.slug}`}
+                          href={cityServicePath(citySlug, s.slug)}
                           className="flex items-center gap-2 text-sm text-gray-600 hover:text-orange-500 transition-colors"
                         >
                           <ServiceIcon slug={s.slug} size="sm" />

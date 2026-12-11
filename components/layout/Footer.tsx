@@ -122,6 +122,14 @@ export default function Footer() {
                   Elastomeric Coatings
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/emergency-roof-repair-phoenix"
+                  className="text-sm text-gray-300 hover:text-orange-400 transition-colors"
+                >
+                  Emergency Roof Repair
+                </Link>
+              </li>
               {topServices.map((s) => (
                 <li key={s.slug}>
                   <Link

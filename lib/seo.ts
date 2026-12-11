@@ -20,6 +20,11 @@ export const PHOENIX_ROOFING_H1 = "Phoenix Roofing Company for Repair and Replac
 export const PHOENIX_ROOFING_INTRO =
   "Looking for roofers in Phoenix? XRP Roofing inspects, repairs, and replaces roofs on homes and businesses across the Valley. Free inspections, written estimates, and storm-damage documentation.";
 
+export const EMERGENCY_PHOENIX_PATH = "/emergency-roof-repair-phoenix";
+export const EMERGENCY_PHOENIX_TITLE = "Emergency Roof Repair Phoenix AZ | XRP";
+export const EMERGENCY_PHOENIX_DESCRIPTION =
+  "Emergency roof repair in Phoenix, AZ for active leaks and monsoon damage on tile, shingle, flat, and foam roofs. Call (623) 300-8097.";
+
 export function cityPageTitle(city: Pick<City, "name" | "slug">): string {
   if (city.slug === "phoenix-az") return "Roofing Contractor Phoenix AZ | XRP";
   return `Roofers in ${city.name}, AZ | XRP Roofing`;
