@@ -7,9 +7,180 @@ import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
 import { OG_IMAGE, PHONE, SITE_URL } from "@/lib/constants";
 import { blogSeo } from "@/lib/seo";
 import CTASection from "@/components/ui/CTASection";
-import { ArticleSchema, FAQSchema } from "@/components/ui/SeoSchema";
+import { ArticleSchema, BreadcrumbSchema, FAQSchema } from "@/components/ui/SeoSchema";
 
 const allPosts: Record<string, BlogPost> = {
+  "how-to-check-arizona-roofer-license-roc": {
+    slug: "how-to-check-arizona-roofer-license-roc",
+    title: "How to Check an Arizona Roofer's License with the ROC Before You Hire",
+    excerpt: "After a monsoon storm rolls through the Valley, roofers seem to appear overnight, knocking on doors in Phoenix, Glendale and Peoria or handing out flyers in Mesa and Scottsdale. Many are legitimate local companies. Some are not. Before you sign anything or hand over a deposit, take two minutes to look up the contractor's license with the Arizona Registrar of Contractors (ROC).\n\nHere's how to do an Arizona ROC license lookup, read the results, and spot storm-chaser red flags.",
+    date: "2026-12-16",
+    readTime: "9 min read",
+    category: "Licensing",
+    metaDescription: "Hiring a licensed roofer in Phoenix? Learn how to use the Arizona ROC license lookup to check status, classification, bond and complaints before you sign.",
+    image: {
+      src: "/images/xrp-roofing/2025-01-26.jpg",
+      alt: "XRP Roofing crew installing underlayment and battens on a concrete tile roof at a Phoenix-area home",
+      caption: "An XRP Roofing crew on a concrete tile roof in the Phoenix area.",
+    },
+    sections: [
+      {
+        heading: "Quick Steps: How to Check a Roofer's License in Arizona",
+        listType: "ordered",
+        listItems: [
+          "Go to the [Arizona ROC Contractor Search](https://roc.az.gov/) at [roc.az.gov](https://roc.az.gov/).",
+          "Enter the contractor's 6-digit ROC license number, business name, or person's name (first name first).",
+          "Open the license record and confirm the status is Active.",
+          "Check that the license classification covers roofing work.",
+          "Review the bond information and complaint history on the record.",
+          "Call the phone number listed on the ROC record to confirm the person you are dealing with represents that company.",
+          "Get the scope of work, price, payment schedule and license number in a written contract.",
+        ],
+      },
+      {
+        heading: "Why Hiring a Licensed Roofer in Phoenix Matters",
+        body: "According to the ROC, if a project's total cost, including labor and materials, is over $1,000, or the work requires a local permit, it must be done by a licensed contractor. Nearly every roof repair, tile lift and relay, or roof replacement costs more than that.\n\nA license also protects you. The ROC notes that a property owner who hires an unlicensed entity has no recourse through the ROC, while with a licensed contractor a residential owner can file a complaint against the license over substandard workmanship and, under certain conditions, may qualify for help from the Residential Contractors' Recovery Fund.\n\nLicensed contractors must also list their ROC license number on ads and customer documents, so if someone quoting your roof won't give you one, that's a warning sign.",
+      },
+      {
+        heading: "The \"Handyman\" Exemption and Its Limits",
+        body: "Arizona's \"handyman\" exemption for unlicensed work is narrow. Under A.R.S. § 32-1121, it applies only when the total price, including labor and materials, is less than $1,000 and the work is casual or minor.\n\nIt does not apply if the work requires a local building permit, is part of a larger project, is split into smaller contracts under $1,000 to get around the law, or if the person advertises without the words \"not a licensed contractor.\" For almost any real roofing job, the exemption won't apply.",
+      },
+      {
+        heading: "How to Use the Arizona ROC License Lookup",
+        body: "The ROC's Contractor Search is free and open to the public.",
+      },
+      {
+        heading: "Search by License Number, Business Name or Person's Name",
+        level: 3,
+        listType: "bullet",
+        listItems: [
+          "**License number.** ROC license numbers are 6 digits. If the number starts with a zero, include it (search \"001234,\" not \"1234\").",
+          "**Name.** This can be a business name or a person's name. Enter a person's first name first, such as \"John Doe\" rather than \"Doe, John.\"",
+          "**Advanced Search.** This narrows results by city, license classification, status and more.",
+        ],
+        closing: "The ROC warns that some unlicensed operators have used a licensed contractor's ROC number without permission, which is why it recommends calling the number on the license record.",
+      },
+      {
+        heading: "What the Search Results Show",
+        body: "Results list the business and any DBA name, license number, classification, status, city and phone number. Opening the full record (\"More Info\") shows:",
+        listType: "bullet",
+        listItems: [
+          "**Status / Action** — whether the license is active.",
+          "**License details** — the class and description, entity type, date first issued, and the date renewed through.",
+          "**Complaint information** — open, disciplined, and resolved or settled cases. The ROC notes that cancelled, dismissed, or some settled complaints are not listed, and that not every public sanction is displayed, so contact the ROC for a complete history.",
+          "**Bond information** — bond type, bond company, amount, amount paid out, amount still available, and bond status.",
+        ],
+      },
+      {
+        heading: "Which Arizona License Classifications Cover Roofing?",
+        body: "The ROC advises making sure the contractor's license class allows the work in the contract. The specialty roofing classifications are:",
+        listType: "bullet",
+        listItems: [
+          "**R-42 Roofing (residential)** — covers roofing and weatherproofing, including roof tile, shingles, shakes, slate, metal roofing systems, urethane foam, and roof insulation or coatings on or above the roof deck.",
+          "**C-42 Roofing (commercial)** — the commercial equivalent of R-42.",
+          "**CR-42 Roofing (dual)** — covers both the C-42 and R-42 scopes.",
+        ],
+        closing: "Roofing isn't limited to those three. General contractor licenses can also include roofing as part of building or repairing a structure. For example, B General Residential Contractor allows the licensee to construct and repair all or any part of a residential structure, and KB-2 Dual Residential and Small Commercial allows the scope of the B-2 General Small Commercial and B General Residential licenses.\n\nSo if a roofer's record shows a general or dual building classification instead of an R-42, that doesn't automatically mean they can't do roofing. If you're unsure, ask the ROC License Department.",
+      },
+      {
+        heading: "Bonds, Complaints and the Residential Contractors' Recovery Fund",
+      },
+      {
+        heading: "The License Bond",
+        level: 3,
+        body: "To be licensed in Arizona, a contractor must have a bond, and the ROC says homeowners can find bond information on the Contractor Search page. Check that the bond status is active and see how much is still available.",
+      },
+      {
+        heading: "Complaints and Disciplinary History",
+        level: 3,
+        body: "A clean complaint history is a good sign, but because the website doesn't display all public disciplinary information, combine it with references and a clear contract.",
+      },
+      {
+        heading: "Who the Recovery Fund Protects",
+        level: 3,
+        body: "The Residential Contractors' Recovery Fund is financial protection that licensed Arizona residential contractors provide to residential homeowners. According to the ROC:",
+        listType: "bullet",
+        listItems: [
+          "It is available only to claimants who own and occupy, or intend to occupy, residential property. In some circumstances it also covers residential lessees and homeowners' or unit owners' associations.",
+          "It does not accept claims from suppliers, subcontractors, laborers or other commercial entities.",
+          "An eligible homeowner can recover a maximum of $30,000 per residence, and no more than the amount needed to complete or repair the project.",
+          "Before filing a Recovery Fund claim, the homeowner must first file a claim against the contractor's license bond and receive a final determination.",
+        ],
+      },
+      {
+        heading: "Red Flags: Storm Chasers and Out-of-State Crews",
+        body: "Monsoon wind, hail and heavy rain often leave roof damage behind, and \"storm chasers\" often follow. The ROC has warned about unlicensed storm chasers who flock to areas after disasters, doing substandard work or taking money up front and leaving. It also reports traveling groups going door to door offering low-cost roofing and other repairs. In August 2026, Arizona's Attorney General issued a similar warning after monsoon storms.\n\nWatch for these red flags:",
+        listType: "bullet",
+        listItems: [
+          "Door-to-door offers right after a storm, especially \"we're in the neighborhood\" or \"leftover materials\" pitches.",
+          "No Arizona ROC license number, or a number that doesn't match the company name.",
+          "Pressure to sign today, or offers to \"handle everything\" with your insurance company.",
+          "Demands for full payment up front, or payment by gift card or cryptocurrency.",
+          "A local phone number answered by someone who can't confirm they represent the licensed company. The ROC notes a local number may be answered by a telemarketer in another state, and such operations may not be licensed in Arizona.",
+          "Requests for cash, or checks made out to an individual instead of the licensed company.",
+        ],
+        closing: "Out-of-state crews should hold a valid Arizona ROC license too. See our [storm damage roof inspection guide](/blog/storm-damage-roof-inspection-arizona) for what a proper inspection includes.",
+      },
+      {
+        heading: "How to File a Complaint with the Arizona ROC",
+        body: "For remodels or repairs, complaints against licensed contractors must be filed within two years from the date work was last performed. For new construction, the deadline is two years from the close of escrow or actual occupancy, whichever came first.\n\nYou can file online through the ROC's portal by registering or logging in and selecting \"File a Complaint.\" If you have workmanship concerns but aren't ready for a formal complaint, the ROC's Building Confidence Program offers a visit from an ROC investigator if the work was completed within the past two years.",
+      },
+      {
+        heading: "Hiring Checklist for Phoenix-Area Homeowners",
+        body: "Before you hire any roofing contractor in Phoenix, Glendale, Peoria, Scottsdale, Mesa or the West Valley:",
+        listType: "ordered",
+        listItems: [
+          "Confirm the license is active on the [ROC Contractor Search](https://roc.az.gov/).",
+          "Confirm the classification covers the roofing work in your contract.",
+          "Review the bond and complaint information.",
+          "Call the phone number on the ROC record to confirm you're dealing with the licensed company.",
+          "Get at least three written estimates and check references, as the ROC recommends.",
+          "Get a written contract with the scope of work, price, payment schedule and license number.",
+          "Don't pay in cash, and don't let payments get ahead of the work.",
+        ],
+        closing: "If your community has an HOA, check its rules before work starts. See our [guide to HOA roofing requirements in Arizona](/blog/hoa-roofing-requirements-arizona).",
+      },
+      {
+        heading: "XRP Roofing Is Licensed with the Arizona ROC",
+        body: "XRP Roofing is licensed with the Arizona Registrar of Contractors, ROC #350898. Our license showed as Active in the ROC Contractor Search on December 16, 2026. We encourage every homeowner to look up any roofer they're considering, including us, before signing a contract.",
+      },
+      {
+        heading: "Schedule Your Free Roof Inspection",
+        body: "Not sure whether your roof needs a repair, or want a second opinion after a storm? XRP Roofing serves homeowners across Phoenix, Glendale, Peoria, Scottsdale, Mesa and the West Valley. Call [(623) 300-8097](tel:+16233008097) or email [info@xrproofing.com](mailto:info@xrproofing.com) to schedule your free roof inspection. You can also learn [how often you should have your roof inspected in Phoenix](/blog/how-often-roof-inspection-phoenix).",
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I check if a roofer is licensed in Arizona?",
+        a: "Use the [Arizona ROC Contractor Search](https://roc.az.gov/) at [roc.az.gov](https://roc.az.gov/). Enter the contractor's 6-digit license number, business name or person's name, then open the record to confirm the license is active and review the classification, bond and complaint information.",
+      },
+      {
+        q: "What license does a roofing contractor need in Arizona?",
+        a: "The specialty classifications are R-42 for residential roofing, C-42 for commercial roofing, and CR-42 for both. Some general and dual licenses, such as B General Residential and KB-2 Dual Residential and Small Commercial, also allow roofing work as part of building or repairing a structure.",
+      },
+      {
+        q: "Does a handyman need a license to repair my roof in Arizona?",
+        a: "Usually, yes. The exemption for unlicensed work applies only to casual or minor work under $1,000 including labor and materials, and not if a building permit is required or the work is part of a larger project.",
+      },
+      {
+        q: "What does the Residential Contractors' Recovery Fund cover?",
+        a: "It provides financial protection from licensed Arizona residential contractors to residential homeowners who own and occupy, or intend to occupy, the property. An eligible homeowner can recover up to $30,000 per residence, subject to the fund's eligibility rules.",
+      },
+      {
+        q: "How long do I have to file a complaint against a licensed roofer?",
+        a: "For remodels or repairs, complaints against licensed contractors must be filed within two years from the date work was last performed.",
+      },
+    ],
+    relatedServices: [
+      { label: "Roof Repair", href: "/services/roof-repair" },
+      { label: "Storm Damage Roofing", href: "/services/storm-damage-roofing" },
+      { label: "Roof Replacement", href: "/services/roof-replacement" },
+    ],
+    relatedReading: [
+      { label: "Emergency Roof Repair in Arizona: What to Do First", href: "/blog/emergency-roof-repair-arizona" },
+      { label: "Insurance Roof Claim Guide for Arizona Homeowners", href: "/blog/insurance-roof-claim-guide-arizona" },
+    ],
+  },
   "phoenix-tile-roofs-fail-inside-out-underlayment-flashing-heat": {
     slug: "phoenix-tile-roofs-fail-inside-out-underlayment-flashing-heat",
     title: "Why Phoenix Tile Roofs Fail From the Inside Out: Understanding Underlayment, Flashing & Heat",
@@ -2211,36 +2382,71 @@ interface BlogImage {
 
 interface BlogSection {
   heading: string;
+  level?: 2 | 3;
   body?: string;
   listItems?: string[];
+  listType?: "ordered" | "bullet";
+  closing?: string;
   image?: BlogImage;
 }
 
-const LINK_PATTERN = /\[([^\]]+)\]\((\/[^\s)]*)\)/g;
+const RICH_TEXT_TOKEN = /(\*\*([^*]+)\*\*)|\[([^\]]+)\]\(([^)\s]+)\)/g;
+const linkClass = "text-orange-700 underline underline-offset-2 hover:text-orange-500 transition-colors";
+
+function toPlainText(text: string) {
+  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
+}
 
 function renderRichText(text: string) {
   const source = text.replaceAll("{{PHONE}}", PHONE);
   const nodes: Array<string | ReactElement> = [];
   let cursor = 0;
 
-  for (const match of source.matchAll(LINK_PATTERN)) {
-    const [raw, label, href] = match;
+  for (const match of source.matchAll(RICH_TEXT_TOKEN)) {
     const start = match.index ?? 0;
     if (start > cursor) nodes.push(source.slice(cursor, start));
-    nodes.push(
-      <Link
-        key={`${href}-${start}`}
-        href={href}
-        className="text-orange-700 underline underline-offset-2 hover:text-orange-500 transition-colors"
-      >
-        {label}
-      </Link>
-    );
-    cursor = start + raw.length;
+
+    if (match[1]) {
+      nodes.push(<strong key={`b-${start}`}>{match[2]}</strong>);
+    } else {
+      const label = match[3];
+      const href = match[4];
+      if (href.startsWith("/")) {
+        nodes.push(
+          <Link key={`l-${start}`} href={href} className={linkClass}>
+            {label}
+          </Link>
+        );
+      } else if (href.startsWith("https://") || href.startsWith("http://")) {
+        nodes.push(
+          <a key={`a-${start}`} href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>
+            {label}
+          </a>
+        );
+      } else if (href.startsWith("tel:") || href.startsWith("mailto:")) {
+        nodes.push(
+          <a key={`c-${start}`} href={href} className={linkClass}>
+            {label}
+          </a>
+        );
+      } else {
+        nodes.push(match[0]);
+      }
+    }
+
+    cursor = start + match[0].length;
   }
 
   if (cursor < source.length) nodes.push(source.slice(cursor));
   return nodes;
+}
+
+function renderParagraphs(text: string) {
+  return text.split(/\n\n+/).map((para, index) => (
+    <p key={index} className="text-gray-700 leading-relaxed mb-4">
+      {renderRichText(para)}
+    </p>
+  ));
 }
 
 interface BlogPost {
@@ -2251,9 +2457,11 @@ interface BlogPost {
   readTime: string;
   category: string;
   metaDescription: string;
+  image?: BlogImage;
   sections: BlogSection[];
   faqs: Array<{ q: string; a: string }>;
   relatedServices: Array<{ label: string; href: string }>;
+  relatedReading?: Array<{ label: string; href: string }>;
 }
 
 export async function generateStaticParams() {
@@ -2273,6 +2481,7 @@ export async function generateMetadata({
   const title = seo?.title ?? post.title;
   const description = seo?.description ?? post.metaDescription;
   const canonical = `${SITE_URL}/blog/${slug}`;
+  const socialImage = post.image?.src ?? OG_IMAGE;
 
   return {
     title,
@@ -2284,13 +2493,13 @@ export async function generateMetadata({
       url: canonical,
       type: "article",
       publishedTime: post.date,
-      images: [{ url: OG_IMAGE }],
+      images: [{ url: socialImage }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [OG_IMAGE],
+      images: [socialImage],
     },
   };
 }
@@ -2312,8 +2521,15 @@ export default async function BlogPostPage({
         description={description}
         slug={post.slug}
         datePublished={post.date}
+        image={post.image?.src}
       />
-      <FAQSchema faqs={post.faqs} />
+      <FAQSchema faqs={post.faqs.map((faq) => ({ q: faq.q, a: toPlainText(faq.a) }))} />
+      <BreadcrumbSchema
+        items={[
+          { label: "Blog", href: "/blog" },
+          { label: post.title },
+        ]}
+      />
 
       <section className="py-16 bg-gray-900">
         <div className="container mx-auto px-4 max-w-3xl">
@@ -2343,54 +2559,112 @@ export default async function BlogPostPage({
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
             <article className="lg:col-span-2 prose prose-gray max-w-none">
-              <p className="text-lg text-gray-700 leading-relaxed mb-6 font-medium">
-                {post.excerpt}
-              </p>
-
-              {post.sections.map((section, i) => (
-                <div key={i}>
-                  <h2 className="text-2xl font-black text-gray-900 mt-8 mb-4">{section.heading}</h2>
-                  {section.image && (
-                    <figure className="mb-6">
-                      <Image
-                        src={section.image.src}
-                        alt={section.image.alt}
-                        width={1600}
-                        height={1200}
-                        sizes="(max-width: 1024px) 100vw, 66vw"
-                        className="w-full h-auto rounded-xl"
-                      />
-                      {section.image.caption && (
-                        <figcaption className="text-gray-500 text-sm mt-2">{section.image.caption}</figcaption>
-                      )}
-                    </figure>
-                  )}
-                  {section.body && (
-                    <p className="text-gray-700 leading-relaxed mb-4">{renderRichText(section.body)}</p>
-                  )}
-                  {section.listItems && (
-                    <ul className="space-y-3 text-gray-700 mb-6">
-                      {section.listItems.map((item, j) => (
-                        <li key={j} className="flex items-start gap-2">
-                          <span className="w-5 h-5 bg-orange-100 rounded-full flex items-center justify-center text-orange-700 font-bold text-xs flex-shrink-0 mt-0.5">{j + 1}</span>
-                          <span>{renderRichText(item)}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
+              {post.excerpt.split(/\n\n+/).map((para, i) => (
+                <p
+                  key={i}
+                  className={
+                    i === 0
+                      ? "text-lg text-gray-700 leading-relaxed mb-6 font-medium"
+                      : "text-gray-700 leading-relaxed mb-6"
+                  }
+                >
+                  {renderRichText(para)}
+                </p>
               ))}
 
-              {/* FAQ section in article */}
+              {post.image && (
+                <figure className="mb-8">
+                  <Image
+                    src={post.image.src}
+                    alt={post.image.alt}
+                    width={1600}
+                    height={1200}
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 66vw"
+                    className="w-full h-auto rounded-xl"
+                  />
+                  {post.image.caption && (
+                    <figcaption className="text-gray-500 text-sm mt-2">{post.image.caption}</figcaption>
+                  )}
+                </figure>
+              )}
+
+              {post.sections.map((section, i) => {
+                const HeadingTag = section.level === 3 ? "h3" : "h2";
+                const headingClass =
+                  section.level === 3
+                    ? "text-xl font-bold text-gray-900 mt-6 mb-3"
+                    : "text-2xl font-black text-gray-900 mt-8 mb-4";
+                return (
+                  <div key={i}>
+                    {section.heading ? <HeadingTag className={headingClass}>{section.heading}</HeadingTag> : null}
+                    {section.image && (
+                      <figure className="mb-6">
+                        <Image
+                          src={section.image.src}
+                          alt={section.image.alt}
+                          width={1600}
+                          height={1200}
+                          sizes="(max-width: 1024px) 100vw, 66vw"
+                          className="w-full h-auto rounded-xl"
+                        />
+                        {section.image.caption && (
+                          <figcaption className="text-gray-500 text-sm mt-2">{section.image.caption}</figcaption>
+                        )}
+                      </figure>
+                    )}
+                    {section.body && renderParagraphs(section.body)}
+                    {section.listItems && section.listType === "bullet" ? (
+                      <ul className="list-disc space-y-3 pl-6 text-gray-700 mb-6 marker:text-orange-600">
+                        {section.listItems.map((item, j) => (
+                          <li key={j} className="pl-1">{renderRichText(item)}</li>
+                        ))}
+                      </ul>
+                    ) : section.listItems && section.listType === "ordered" ? (
+                      <ol className="list-decimal space-y-3 pl-6 text-gray-700 mb-6 marker:font-bold marker:text-orange-700">
+                        {section.listItems.map((item, j) => (
+                          <li key={j} className="pl-1">{renderRichText(item)}</li>
+                        ))}
+                      </ol>
+                    ) : section.listItems ? (
+                      <ul className="space-y-3 text-gray-700 mb-6">
+                        {section.listItems.map((item, j) => (
+                          <li key={j} className="flex items-start gap-2">
+                            <span className="w-5 h-5 bg-orange-100 rounded-full flex items-center justify-center text-orange-700 font-bold text-xs flex-shrink-0 mt-0.5">{j + 1}</span>
+                            <span>{renderRichText(item)}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+                    {section.closing && renderParagraphs(section.closing)}
+                  </div>
+                );
+              })}
+
               <h2 className="text-2xl font-black text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
               <div className="space-y-5">
                 {post.faqs.map((faq, i) => (
                   <div key={i} className="border border-gray-200 rounded-xl p-5">
                     <h3 className="font-bold text-gray-900 mb-2">{faq.q}</h3>
-                    <p className="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-gray-600 text-sm leading-relaxed">{renderRichText(faq.a)}</p>
                   </div>
                 ))}
               </div>
+
+              {post.relatedReading && post.relatedReading.length > 0 && (
+                <div className="mt-10">
+                  <h2 className="text-2xl font-black text-gray-900 mb-4">Related reading</h2>
+                  <ul className="list-disc space-y-2 pl-6 text-gray-700 marker:text-orange-600">
+                    {post.relatedReading.map((item) => (
+                      <li key={item.href} className="pl-1">
+                        <Link href={item.href} className={linkClass}>
+                          {item.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </article>
 
             <aside className="space-y-6">

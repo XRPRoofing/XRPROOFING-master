@@ -25,6 +25,14 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "how-to-check-arizona-roofer-license-roc",
+    title: "How to Check an Arizona Roofer's License with the ROC Before You Hire",
+    excerpt: "After a monsoon storm rolls through the Valley, roofers seem to appear overnight, knocking on doors in Phoenix, Glendale and Peoria or handing out flyers in Mesa and Scottsdale. Many are legitimate local companies. Some are not. Before you sign anything or hand over a deposit, take two minutes to look up the contractor's license with the Arizona Registrar of Contractors (ROC).",
+    date: "2026-12-16",
+    readTime: "9 min read",
+    category: "Licensing",
+  },
+  {
     slug: "phoenix-tile-roofs-fail-inside-out-underlayment-flashing-heat",
     title: "Why Phoenix Tile Roofs Fail From the Inside Out: Understanding Underlayment, Flashing & Heat",
     excerpt: "Many Phoenix homeowners believe their concrete or clay tile roof is the primary defense against water. While tile is extremely durable, it is only one part of the system. In Arizona's extreme climate, most tile roofs fail from the inside out — long before the tiles themselves wear out.",
@@ -250,7 +258,7 @@ const posts = [
   },
 ];
 
-const categories = ["All", "Roof Coatings", "Emergency Repair", "Storm Damage", "Commercial Roofing", "HOA Roofing", "Maintenance", "Materials", "Repair & Replacement", "Arizona Climate", "Insurance"];
+const categories = ["All", "Licensing", "Roof Coatings", "Emergency Repair", "Storm Damage", "Commercial Roofing", "HOA Roofing", "Maintenance", "Materials", "Repair & Replacement", "Arizona Climate", "Insurance"];
 
 export default function BlogPage() {
   return (

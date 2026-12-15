@@ -27,6 +27,7 @@ interface ArticleSchemaProps {
   description: string;
   slug: string;
   datePublished: string;
+  image?: string;
 }
 
 interface ReviewSchemaProps {
@@ -201,16 +202,19 @@ export function BreadcrumbSchema({ items }: BreadcrumbSchemaProps) {
   );
 }
 
-export function ArticleSchema({ title, description, slug, datePublished }: ArticleSchemaProps) {
+export function ArticleSchema({ title, description, slug, datePublished, image }: ArticleSchemaProps) {
+  const pageUrl = `${SITE_URL}/blog/${slug}`;
+  const imagePath = image ?? OG_IMAGE;
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     headline: title,
     description,
     datePublished,
     dateModified: datePublished,
-    mainEntityOfPage: `${SITE_URL}/blog/${slug}`,
-    image: `${SITE_URL}${OG_IMAGE}`,
+    url: pageUrl,
+    mainEntityOfPage: pageUrl,
+    image: imagePath.startsWith("http") ? imagePath : `${SITE_URL}${imagePath}`,
     author: {
       "@type": "Organization",
       name: SITE_NAME,
