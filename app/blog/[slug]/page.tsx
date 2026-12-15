@@ -19,9 +19,9 @@ const allPosts: Record<string, BlogPost> = {
     category: "Licensing",
     metaDescription: "Hiring a licensed roofer in Phoenix? Learn how to use the Arizona ROC license lookup to check status, classification, bond and complaints before you sign.",
     image: {
-      src: "/images/xrp-roofing/2025-01-26.jpg",
-      alt: "XRP Roofing crew installing underlayment and battens on a concrete tile roof at a Phoenix-area home",
-      caption: "An XRP Roofing crew on a concrete tile roof in the Phoenix area.",
+      src: "/images/blog/arizona-roc-licensed-shingle-roof.webp",
+      alt: "New architectural shingle roof installed by XRP Roofing in Arizona",
+      caption: "A new architectural shingle roof in the Arizona desert.",
     },
     sections: [
       {
