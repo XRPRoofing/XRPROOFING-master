@@ -55,6 +55,11 @@ export function servicePageH1(service: Pick<Service, "name">): string {
 type BlogSeo = { title: string; description: string };
 
 export const blogSeo: Record<string, BlogSeo> = {
+  "how-to-check-arizona-roofer-license-roc": {
+    title: "How to Check an Arizona Roofer's ROC License Before Hiring",
+    description:
+      "Hiring a licensed roofer in Phoenix? Learn how to use the Arizona ROC license lookup to check status, classification, bond and complaints before you sign.",
+  },
   "phoenix-tile-roofs-fail-inside-out-underlayment-flashing-heat": {
     title: "Why Phoenix Tile Roofs Fail Inside Out | XRP",
     description:
