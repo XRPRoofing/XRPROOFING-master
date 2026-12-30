@@ -309,6 +309,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/our-process/",
+        destination: "/our-process",
+        permanent: true,
+      },
+      {
         source: "/contact/",
         destination: "/contact",
         permanent: true,

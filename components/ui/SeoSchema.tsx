@@ -271,6 +271,43 @@ export function ReviewSchema({ authorName, reviewBody, ratingValue = 5 }: Review
   );
 }
 
+interface HowToStep {
+  name: string;
+  text: string;
+}
+
+interface HowToSchemaProps {
+  name: string;
+  description: string;
+  pagePath: string;
+  steps: HowToStep[];
+}
+
+export function HowToSchema({ name, description, pagePath, steps }: HowToSchemaProps) {
+  const pageUrl = `${SITE_URL}${pagePath}`;
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name,
+    description,
+    url: pageUrl,
+    step: steps.map((step, index) => ({
+      "@type": "HowToStep",
+      position: index + 1,
+      name: step.name,
+      text: step.text,
+      url: `${pageUrl}#step-${index + 1}`,
+    })),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
 export function WebSiteSchema() {
   const schema = {
     "@context": "https://schema.org",

@@ -103,6 +103,9 @@ export default function Header() {
             <Link href="/about" className="px-3 py-2 text-gray-700 hover:text-[#1a3a8f] font-medium text-sm rounded-md hover:bg-[#eef2fb] transition-colors">
               About
             </Link>
+            <Link href="/our-process" className="px-3 py-2 text-gray-700 hover:text-[#1a3a8f] font-medium text-sm rounded-md hover:bg-[#eef2fb] transition-colors">
+              Our Process
+            </Link>
             <Link href="/blog" className="px-3 py-2 text-gray-700 hover:text-[#1a3a8f] font-medium text-sm rounded-md hover:bg-[#eef2fb] transition-colors">
               Blog
             </Link>
@@ -173,6 +176,7 @@ export default function Header() {
               { href: "/locations", label: "Locations" },
               { href: "/phoenix-foam-roofing", label: "Foam Roofing" },
               { href: "/about", label: "About" },
+              { href: "/our-process", label: "Our Process" },
               { href: "/blog", label: "Blog" },
               { href: "/contact", label: "Contact" },
               { href: "/book", label: "Get a Free Estimate" },

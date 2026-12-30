@@ -168,6 +168,7 @@ export default function Footer() {
             <ul className="space-y-2 mb-6">
               {[
                 { href: "/about", label: "About Us" },
+                { href: "/our-process", label: "Our Process" },
                 { href: "/contact", label: "Contact Us" },
                 { href: "/blog", label: "Roofing Blog" },
                 { href: "/locations", label: "All Locations" },

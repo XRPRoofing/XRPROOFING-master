@@ -161,12 +161,18 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-8 flex gap-4">
+              <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4">
                 <Link
                   href="/about"
                   className="inline-flex items-center gap-2 bg-orange-700 hover:bg-orange-800 text-white px-6 py-3 rounded-xl font-bold text-sm transition-colors"
                 >
                   About XRP Roofing <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  href="/our-process"
+                  className="inline-flex items-center gap-2 border-2 border-gray-300 hover:border-orange-400 text-gray-700 hover:text-orange-600 px-6 py-3 rounded-xl font-bold text-sm transition-colors"
+                >
+                  Our Process
                 </Link>
                 <Link
                   href="/contact"
