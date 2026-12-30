@@ -16,6 +16,10 @@ export const PHOENIX_ROOFING_TITLE = "Roofing Company Phoenix AZ | XRP";
 export const PHOENIX_ROOFING_DESCRIPTION =
   "Phoenix roofing company for repair, replacement, tile, and storm damage. Local roofers in Phoenix with free inspections from XRP Roofing.";
 
+export const OUR_PROCESS_TITLE = "Our Roofing Process | XRP Roofing Phoenix";
+export const OUR_PROCESS_DESCRIPTION =
+  "See how XRP Roofing works from inspection to final walkthrough. Good, Better, and Best options, a project manager, rooftop delivery, and a clean job site.";
+
 export const PHOENIX_ROOFING_H1 = "Phoenix Roofing Company for Repair and Replacement";
 export const PHOENIX_ROOFING_INTRO =
   "Looking for roofers in Phoenix? XRP Roofing inspects, repairs, and replaces roofs on homes and businesses across the Valley. Free inspections, written estimates, and storm-damage documentation.";
